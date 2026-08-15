@@ -581,7 +581,7 @@ img {
 .experience__date {
   display: block;
   font-size: var(--small-font-size);
-  margin-bottom: .75rem;
+  margin-bottom: .25rem;
 }
 
 /* SKILLS */
@@ -796,7 +796,7 @@ img {
 
 @media screen and (min-width: 301px) {
   .experience__date {
-    margin-bottom: 4px;
+    margin-bottom: 0.25rem;
   }
 
   .experience__description {
@@ -829,7 +829,7 @@ img {
   }
 
   .experience__date {
-    margin-bottom: 4px;
+    margin-bottom: 0.25rem;
   }
 
   .experience__description {
@@ -1021,7 +1021,7 @@ img {
 
   .experience__date {
     font-size: var(--normal-font-size);
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.5rem;
   }
 
   .skills__content {
