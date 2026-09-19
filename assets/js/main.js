@@ -44,7 +44,7 @@ const sendEmail=(e)=>{
     e.preventDefault();
 
     // serviceID - templateID - #form - publicKey
-    emailjs.sendForm('service_45bxu1v','template_f1utjfu','#contact-form','eXMgMjWpp0jVEYEUk')
+    emailjs.sendForm('service_93s5lws','template_vovrp79','#contact-form','j2OBdRyhaImk_9m6V')
         .then(()=>{
             //Show sent message
             conatctMessage.textContent="Message sent successfully ✅"
