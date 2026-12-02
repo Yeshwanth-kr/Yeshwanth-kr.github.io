@@ -3,7 +3,7 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://yeshwanth.online/</loc>
+    <loc>https://yeshwanth.net/</loc>
     <lastmod>2025-11-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -11,7 +11,7 @@
 
   <!-- Profile Picture -->
     <url>
-    <loc>https://yeshwanth.online/assets/img/home-perfil.webp</loc>
+    <loc>https://yeshwanth.net/assets/img/home-perfil.webp</loc>
     <lastmod>2025-11-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -19,7 +19,7 @@
 
   <!-- Work -->
   <url>
-    <loc>https://yeshwanth.online/#work</loc>
+    <loc>https://yeshwanth.net/#work</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -27,7 +27,7 @@
 
   <!-- Info -->
   <url>
-    <loc>https://yeshwanth.online/#info</loc>
+    <loc>https://yeshwanth.net/#info</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -35,7 +35,7 @@
 
   <!-- Services -->
   <url>
-    <loc>https://yeshwanth.online/#services</loc>
+    <loc>https://yeshwanth.net/#services</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -43,7 +43,7 @@
 
   <!-- Contact -->
   <url>
-    <loc>https://yeshwanth.online/#contact</loc>
+    <loc>https://yeshwanth.net/#contact</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -51,42 +51,42 @@
 
   <!-- Projects -->
   <url>
-    <loc>https://visualize.yeshwanth.online/</loc>
+    <loc>https://visualize.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://budget.yeshwanth.online/</loc>
+    <loc>https://budget.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://college-website.yeshwanth.online/</loc>
+    <loc>https://college-website.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://feed.yeshwanth.online/</loc>
+    <loc>https://feed.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://veloce.yeshwanth.online/</loc>
+    <loc>https://veloce.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://scratchpad.yeshwanth.online/</loc>
+    <loc>https://scratchpad.yeshwanth.net/</loc>
     <lastmod>2025-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
