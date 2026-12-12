@@ -182,7 +182,7 @@ img {
 .nav__logo {
   color: var(--title-color);
   font-weight: var(--font-bold);
-  font-size: var(--normal-font-size);
+  font-size: var(--h1-font-size);
 }
 
 .nav__toggle,
@@ -190,6 +190,7 @@ img {
   font-size: 1.5rem;
   color: var(--title-color);
   cursor: pointer;
+  background: transparent;
 }
 
 .hidden_seo {
@@ -776,7 +777,7 @@ img {
   bottom: 3rem;
 }
 
-/* =============== BREAKPOINTS ===============
+/* =============== BREAKPOINTS =============== */
 /* For small devices */
 @media screen and (max-width: 300px) {
   .container {

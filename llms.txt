@@ -1,0 +1,23 @@
+# V Yeshwanth Krishna
+
+> Portfolio of V Yeshwanth Krishna, Software Development Engineer and Full-Stack Developer based in Sri Vijaya Puram, Andaman & Nicobar Islands, India.
+
+## Profile
+- **Role:** Software Development Engineer
+- **Core Stack:** React, Next.js 15, Node.js, Express, TypeScript, MySQL, MongoDB, Python, AWS, Docker
+- **Website:** https://yeshwanth.net/
+- **GitHub:** https://github.com/Yeshwanth-kr
+- **LinkedIn:** https://www.linkedin.com/in/Yeshwanth-Kr
+- **Resume:** https://raw.githubusercontent.com/Yeshwanth-kr/latex-resume/main/resume_PDFs/Yeshwanth_Krishna_SDE.pdf
+
+## Featured Web Applications
+- [Pathfinding Visualizer](https://visualize.yeshwanth.net/): Progressive Web App to visualize graph and pathfinding search algorithms.
+- [ScratchPad](https://scratchpad.yeshwanth.net/): Excalidraw-inspired browser whiteboard built with React and HTML5 Canvas API.
+- [Budget Tracker](https://budget.yeshwanth.net/): Client-side personal budget management app built with React custom hooks and LocalStorage.
+- [Veloce Kanban](https://veloce.yeshwanth.net/): Kanban task board featuring fluid drag-and-drop mechanics across dynamic containers.
+
+## Services
+- Full-Stack Web Development (Frontend, Backend APIs, Relational & NoSQL Databases)
+- Responsive & WCAG-Accessible Web Design
+- API Integration & Serverless Backend Architecture
+- Web Application Security & Performance Optimization

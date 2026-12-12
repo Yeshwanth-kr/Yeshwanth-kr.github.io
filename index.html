@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,7 +7,9 @@
       name="description"
       content="Portfolio of Yeshwanth Krishna, Software Development Engineer at NSRY, SVP. Specializing in Next.js 15, AI-integrated MERN applications, and high-performance system architecture."
     />
-    
+    <link rel="canonical" href="https://yeshwanth.net/" />
+    <meta name="robots" content="index, follow" />
+
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://yeshwanth.net/" />
@@ -45,27 +47,45 @@
     />
 
     <!--=============== FAVICON ===============-->
-    <link rel="icon" href="assets/img/favicon.png" type="image/x-icon" />
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
 
     <!--=============== REMIXICONS ===============-->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css" media="print" onload="this.media='all'">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
     <!--=============== CSS ===============-->
     <link rel="stylesheet" href="assets/css/styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" media="print" onload="this.media='all'">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap"
+      media="print"
+      onload="this.media = 'all'"
+    />
     <noscript>
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap">
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css"
+      />
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap"
+      />
     </noscript>
     <title>Yeshwanth Krishna's Portfolio</title>
   </head>
   <body>
     <!--==================== HEADER ====================-->
     <header class="header" id="header">
-      <nav class="nav container">
-        <a href="#" aria-label="Go to Home" class="nav__logo"><h1>Yeshwanth</h1></a>
+      <nav class="nav container" aria-label="Primary Navigation">
+        <a href="#home" aria-label="Yeshwanth Krishna — Home" class="nav__logo">
+          <span>Yeshwanth</span>
+        </a>
 
         <div class="nav__menu" id="nav-menu">
           <ul class="nav__list">
@@ -74,45 +94,75 @@
             </li>
 
             <li>
-              <a href="#work" aria-label="Go to Work Section" class="nav__link">Work</a>
+              <a href="#work" aria-label="Go to Work Section" class="nav__link"
+                >Work</a
+              >
             </li>
 
             <li>
-              <a href="#info" aria-label="Go to Info Section" class="nav__link">My Info</a>
+              <a href="#info" aria-label="Go to Info Section" class="nav__link"
+                >My Info</a
+              >
             </li>
 
             <li>
-              <a href="#services" aria-label="Go to Services Section" class="nav__link">Services</a>
+              <a
+                href="#services"
+                aria-label="Go to Services Section"
+                class="nav__link"
+                >Services</a
+              >
             </li>
 
             <li>
-              <a href="#contact" aria-label="Go to Contact Section" class="nav__link">Contact Me</a>
+              <a
+                href="#contact"
+                aria-label="Go to Contact Section"
+                class="nav__link"
+                >Contact Me</a
+              >
             </li>
           </ul>
 
           <!-- Close Button-->
-          <div class="nav__close" id="nav-close">
+          <button
+            type="button"
+            class="nav__close"
+            id="nav-close"
+            aria-label="Close navigation menu"
+          >
             <i class="ri-close-large-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- Toggle Button-->
-        <div class="nav__toggle" id="nav-toggle">
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
           <i class="ri-menu-line"></i>
-        </div>
+        </button>
       </nav>
     </header>
 
     <!--==================== MAIN ====================-->
-    <main class="main">
+    <main class="main" id="main-content">
       <!--==================== HOME ====================-->
-      <section class="home section" id="home">
+      <section class="home section" id="home" aria-labelledby="home-name">
         <div class="home__container container grid">
           <img
             src="/assets/img/home-perfil.webp"
             alt="V Yeshwanth Krishna — Software Development Engineer"
             title="V Yeshwanth Krishna"
             loading="eager"
+            width="400"
+            height="400"
+            fetchpriority="high"
+            decoding="sync"
           />
 
           <div class="home__data">
@@ -120,12 +170,21 @@
               Yeshwanth <br />
               Krishna
             </h1>
-            <h2 class="home__profession"><span class="typing"></span></h3>
+            <h2
+              class="home__profession"
+              aria-label="Software Development Engineer"
+            >
+              <span class="typing" aria-hidden="true"></span>
+            </h2>
           </div>
 
-          <a href="#work" aria-label="Go to Work Page" class="home__scroll">
+          <a
+            href="#work"
+            aria-label="Scroll to Recent Works"
+            class="home__scroll"
+          >
             <div class="home__scroll-box">
-              <i class="ri-arrow-down-line"></i>
+              <i class="ri-arrow-down-line" aria-hidden="true"></i>
             </div>
 
             <span class="home__scroll-text">Recent Works</span>
@@ -134,8 +193,8 @@
       </section>
 
       <!--==================== WORKS ====================-->
-      <section class="work section" id="work">
-        <h2 class="section__title">RECENT WORKS</h2>
+      <section class="work section" id="work" aria-labelledby="work-title">
+        <h2 class="section__title" id="work-title">RECENT WORKS</h2>
 
         <div class="work__container container grid">
           <article class="work__card">
@@ -143,6 +202,8 @@
               href="https://visualize.yeshwanth.net/"
               target="_blank"
               class="work__link"
+              rel="noopener noreferrer"
+              aria-label="Open Visual Search web app"
             >
               <h2 class="work__title">Pathfinding Visualizer</h2>
               <p class="work__description">
@@ -151,41 +212,48 @@
 
               <img
                 src="/assets/img/visual-search/visual-search-553.webp"
-                srcset="assets/img/visual-search/visual-search-444.webp 444w,
-                        assets/img/visual-search/visual-search-553.webp 553w"
+                srcset="
+                  assets/img/visual-search/visual-search-444.webp 444w,
+                  assets/img/visual-search/visual-search-553.webp 553w
+                "
                 sizes="(max-width: 768px) 553px, 444px"
-                alt="Visual Search"
+                alt="Visual Search Preview"
                 class="work__img"
                 loading="lazy"
                 width="444"
                 height="277"
               />
-              <i class="ri-arrow-right-line"></i>
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
             </a>
           </article>
           <article class="work__card">
             <a
-              href="https://scratchpad.yeshwanth.net"
+              href="https://scratchpad.yeshwanth.net/"
               target="_blank"
               class="work__link"
+              rel="noopener noreferrer"
+              aria-label="Open ScratchPad web app"
             >
               <h2 class="work__title">ScratchPad</h2>
               <p class="work__description">
-                Excalidraw-inspired whiteboard application using React and Canvas API.
+                Excalidraw-inspired whiteboard application using React and
+                Canvas API.
               </p>
 
               <img
                 src="/assets/img/scratchpad/scratchpad-553.webp"
-                srcset="assets/img/scratchpad/scratchpad-444.webp 444w,
-                        assets/img/scratchpad/scratchpad-553.webp 553w"
+                srcset="
+                  assets/img/scratchpad/scratchpad-444.webp 444w,
+                  assets/img/scratchpad/scratchpad-553.webp 553w
+                "
                 sizes="(max-width: 768px) 553px, 444px"
-                alt="Content Dashboard"
+                alt="Scratchpad Preview"
                 class="work__img"
                 loading="lazy"
                 width="444"
                 height="277"
               />
-              <i class="ri-arrow-right-line"></i>
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
             </a>
           </article>
           <article class="work__card">
@@ -193,6 +261,8 @@
               href="https://budget.yeshwanth.net/"
               target="_blank"
               class="work__link"
+              rel="noopener noreferrer"
+              aria-label="Open Budget Tracker web app"
             >
               <h2 class="work__title">Budget Tracker</h2>
               <p class="work__description">
@@ -201,41 +271,47 @@
               </p>
               <img
                 src="/assets/img/budget/budget-553.webp"
-                srcset="assets/img/budget/budget-444.webp 444w,
-                        assets/img/budget/budget-553.webp 553w"
+                srcset="
+                  assets/img/budget/budget-444.webp 444w,
+                  assets/img/budget/budget-553.webp 553w
+                "
                 sizes="(max-width: 768px) 553px, 444px"
-                alt="Budget Tracker"
+                alt="Budget Tracker Preview"
                 class="work__img"
                 loading="lazy"
                 width="444"
                 height="277"
               />
-              <i class="ri-arrow-right-line"></i>
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
             </a>
           </article>
           <article class="work__card">
             <a
-              href="https://veloce.yeshwanth.net"
+              href="https://veloce.yeshwanth.net/"
               target="_blank"
               class="work__link"
+              rel="noopener noreferrer"
+              aria-label="Open Veloce Kanban web app"
             >
               <h2 class="work__title">Veloce Kanban</h2>
               <p class="work__description">
-                A Kanban board with fluid drag-and-drop mechanics across dynamic containers
+                A Kanban board with fluid drag-and-drop mechanics across dynamic
+                containers
               </p>
               <img
                 src="/assets/img/veloce/veloce-553.webp"
-                srcset="assets/img/veloce/veloce-444.webp 444w,
-                        assets/img/veloce/veloce-553.webp 553w"
+                srcset="
+                  assets/img/veloce/veloce-444.webp 444w,
+                  assets/img/veloce/veloce-553.webp 553w
+                "
                 sizes="(max-width: 768px) 553px, 444px"
-                alt="College Website"
+                alt="Veloce Kanban Preview"
                 class="work__img"
                 loading="lazy"
                 width="444"
                 height="277"
               />
-
-              <i class="ri-arrow-right-line"></i>
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
             </a>
           </article>
           <!--<article class="work__card">
@@ -255,35 +331,39 @@
       </section>
 
       <!--==================== INFO ====================-->
-      <section class="info section" id="info">
-        <h2 class="section__title">MY INFO</h2>
-
+      <section class="info section" id="info" aria-labelledby="info-title">
+        <h2 class="section__title" id="info-title">MY INFO</h2>
         <div class="info__container container grid">
           <!-- About-->
           <div class="about grid">
             <div class="about__content">
               <h3 class="info__title">About Me</h3>
               <p class="about__description">
-                <b>AI-driven Full-Stack Developer</b><br />• Specializing in
-                <b>React</b>, <b>Node.js</b>, and <b>REST APIs</b><br />•
-                Passionate about building performant, accessible, and scalable
+                <strong>AI-driven Full-Stack Developer</strong><br />
+                • Specializing in <strong>React</strong>,
+                <strong>Node.js</strong>, and <strong>REST APIs</strong><br />
+                • Passionate about building performant, accessible, and scalable
                 user interfaces.
               </p>
 
               <a
                 href="https://raw.githubusercontent.com/Yeshwanth-kr/latex-resume/main/resume_PDFs/Yeshwanth_Krishna_SDE.pdf"
-                download=""
+                download="Yeshwanth_Krishna_SDE.pdf"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="button about__button"
-                >Download Resume</a
               >
+                Download Resume
+              </a>
             </div>
 
             <img
               src="/assets/img/home-perfil.webp"
-              alt="Profile Picture"
+              alt="Portrait of V Yeshwanth Krishna"
               class="about__img"
-              fetchpriority="high"
+              width="350"
+              height="350"
+              loading="lazy"
             />
           </div>
         </div>
@@ -335,12 +415,12 @@
                 <span class="experience__date">Jan 2023 - Present</span>
                 <p class="experience__description">
                   • Managed full-cycle SDLC for diverse clients, delivering
-                  production-ready platforms using <b>Next.js 15</b>,
-                  <b>TypeScript</b>, and <b>AWS</b>.<br />
+                  production-ready platforms using <strong>Next.js 15</strong>,
+                  <strong>TypeScript</strong>, and <strong>AWS</strong>.<br />
                   • Optimized database schemas and API orchestration, resulting
-                  in a <b>40% increase</b> in performance scores.<br />
-                  • Integrated <b>Gemini 2.0</b> LLM-based automation into
-                  enterprise systems to streamline business workflows.
+                  in a <strong>40% increase</strong> in performance scores.<br />
+                  • Integrated <strong>Gemini 2.0</strong> LLM-based automation
+                  into enterprise systems to streamline business workflows.
                 </p>
               </div>
             </div>
@@ -395,7 +475,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-                alt="image"
+                alt="Python logo"
                 class="skills__img"
               />
               <span class="skills__name">Python</span>
@@ -404,7 +484,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-                alt="image"
+                alt="Java logo"
                 class="skills__img"
               />
               <span class="skills__name">Java</span>
@@ -413,7 +493,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-                alt="image"
+                alt="Javascript logo"
                 class="skills__img"
               />
               <span class="skills__name">Javascript</span>
@@ -422,7 +502,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-                alt="image"
+                alt="HTML logo"
                 class="skills__img"
               />
               <span class="skills__name">HTML</span>
@@ -431,7 +511,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-                alt="image"
+                alt="CSS logo"
                 class="skills__img"
               />
               <span class="skills__name">CSS</span>
@@ -440,7 +520,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-                alt="image"
+                alt="React logo"
                 class="skills__img"
               />
               <span class="skills__name">React</span>
@@ -449,7 +529,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-                alt="image"
+                alt="Node.Js logo"
                 class="skills__img"
               />
               <span class="skills__name">Node.Js</span>
@@ -458,7 +538,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-                alt="image"
+                alt="MongoDB logo"
                 class="skills__img"
               />
               <span class="skills__name">MongoDB</span>
@@ -467,7 +547,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-                alt="image"
+                alt="MySQL logo"
                 class="skills__img"
               />
               <span class="skills__name">MySQL</span>
@@ -476,7 +556,7 @@
             <div class="skills__box">
               <img
                 src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-                alt="image"
+                alt="Git logo"
                 class="skills__img"
               />
               <span class="skills__name">Git</span>
@@ -485,7 +565,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg"
-                alt="image"
+                alt="AWS logo"
                 class="skills__img"
               />
               <span class="skills__name">AWS</span>
@@ -494,7 +574,7 @@
             <div class="skills__box">
               <img
                 src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
-                alt="image"
+                alt="Docker logo"
                 class="skills__img"
               />
               <span class="skills__name">Docker</span>
@@ -504,12 +584,16 @@
       </section>
 
       <!--==================== SERVICES ====================-->
-      <section class="services section" id="services">
-        <h2 class="section__title">Services</h2>
+      <section
+        class="services section"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <h2 class="section__title" id="services-title">Services</h2>
 
         <div class="services__container container grid">
           <article class="services__card">
-            <i class="ri-code-line services__icon"></i>
+            <i class="ri-code-line services__icon" aria-hidden="true"></i>
             <h3 class="services__title">Web Development</h3>
             <p class="services__description">
               Creating and maintaining websites and web applications. It
@@ -519,7 +603,7 @@
           </article>
 
           <article class="services__card">
-            <i class="ri-pencil-line services__icon"></i>
+            <i class="ri-pencil-line services__icon" aria-hidden="true"></i>
             <h3 class="services__title">Responsive & Accessible Web Design</h3>
             <p class="services__description">
               Craft user-friendly, mobile-first websites using HTML, CSS,
@@ -529,7 +613,7 @@
           </article>
 
           <article class="services__card">
-            <i class="ri-server-line services__icon"></i>
+            <i class="ri-server-line services__icon" aria-hidden="true"></i>
             <h3 class="services__title">
               API Integration & Serverless Backend
             </h3>
@@ -541,7 +625,7 @@
           </article>
 
           <article class="services__card">
-            <i class="ri-lock-star-line services__icon"></i>
+            <i class="ri-lock-star-line services__icon" aria-hidden="true"></i>
             <h3 class="services__title">Security & Web App Hardening</h3>
             <p class="services__description">
               Incorporate security best practices: HTTPS, CSRF/XSS protection,
@@ -562,14 +646,19 @@
       </section>
 
       <!--==================== CONTACT ====================-->
-      <section class="contact section" id="contact">
-        <h2 class="section__title">Contact Me</h2>
+      <section
+        class="contact section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <h2 class="section__title" id="contact-title">Contact Me</h2>
         <div class="contact__container container grid">
           <form action="" class="contact__form grid" id="contact-form">
             <div class="contact__group grid">
               <input
                 type="text"
                 name="user_name"
+                aria-label="Your Name"
                 placeholder="Name"
                 required
                 class="contact__input"
@@ -577,6 +666,7 @@
               <input
                 type="email"
                 name="user_email"
+                aria-label="Your Email Address"
                 placeholder="E-Mail"
                 required
                 class="contact__input"
@@ -585,69 +675,78 @@
 
             <textarea
               name="user_message"
+              aria-label="Your Message"
               placeholder="Message"
               required
               class="contact__input contact__area"
             ></textarea>
-            <button aria-label="Send Message" type="submit" class="button contact__button">
+            <button
+              aria-label="Send Message"
+              type="submit"
+              class="button contact__button"
+            >
               Send Message
             </button>
 
-            <p class="contact__message" id="contact-message"></p>
+            <p
+              class="contact__message"
+              id="contact-message"
+              role="status"
+              aria-live="polite"
+            ></p>
           </form>
 
           <div class="contact__social grid">
             <a
               href="https://www.linkedin.com/in/Yeshwanth-Kr"
               target="_blank"
+              rel="noopener noreferrer"
               class="contact__social-link"
             >
-              <i class="ri-linkedin-box-line"></i>
-              <span>Linkedin</span>
+              <i class="ri-linkedin-box-line" aria-hidden="true"></i>
+              <span>LinkedIn</span>
             </a>
 
             <a
               href="https://www.instagram.com/yeshwanth__kr/"
               target="_blank"
+              rel="noopener noreferrer"
               class="contact__social-link"
             >
-              <i class="ri-instagram-line"></i>
+              <i class="ri-instagram-line" aria-hidden="true"></i>
               <span>Instagram</span>
             </a>
 
             <a
               href="https://github.com/Yeshwanth-kr"
               target="_blank"
+              rel="noopener noreferrer"
               class="contact__social-link"
             >
-              <i class="ri-github-line"></i>
-              <span>Github</span>
+              <i class="ri-github-line" aria-hidden="true"></i>
+              <span>GitHub</span>
             </a>
 
             <a
               href="https://x.com/yeshwanth__kr"
               target="_blank"
+              rel="noopener noreferrer"
               class="contact__social-link"
             >
-              <i class="ri-twitter-x-line"></i>
+              <i class="ri-twitter-x-line" aria-hidden="true"></i>
               <span>Twitter</span>
             </a>
 
             <a
               href="mailto:YeshwanthKrishna37@gmail.com"
-              target="_blank"
               class="contact__social-link"
             >
-              <i class="ri-mail-line"></i>
+              <i class="ri-mail-line" aria-hidden="true"></i>
               <span>E-Mail</span>
             </a>
 
-            <a
-              href="tel:917063929660"
-              target="_blank"
-              class="contact__social-link"
-            >
-              <i class="ri-phone-line"></i>
+            <a href="tel:+917063929660" class="contact__social-link">
+              <i class="ri-phone-line" aria-hidden="true"></i>
               <span>Phone</span>
             </a>
           </div>
@@ -660,15 +759,24 @@
       <div class="footer__container container grid">
         <ul class="footer__links">
           <li>
-            <a href="#home" aria-label="Go to Home Page" class="footer__link active-link">Home</a>
+            <a
+              href="#home"
+              aria-label="Go to Home Page"
+              class="footer__link active-link"
+              >Home</a
+            >
           </li>
 
           <li>
-            <a href="#work" aria-label="Go to Work Section" class="footer__link">Work</a>
+            <a href="#work" aria-label="Go to Work Section" class="footer__link"
+              >Work</a
+            >
           </li>
 
           <li>
-            <a href="#info" aria-label="Go to Info Section" class="footer__link">My Info</a>
+            <a href="#info" aria-label="Go to Info Section" class="footer__link"
+              >My Info</a
+            >
           </li>
         </ul>
 
@@ -679,8 +787,13 @@
     </footer>
 
     <!--========== SCROLL UP ==========-->
-    <a href="#home" aria-label="Go to Home Page" class="scrollup" id="scroll-up">
-      <i class="ri-arrow-up-line"></i>
+    <a
+      href="#home"
+      aria-label="Scroll back to top"
+      class="scrollup"
+      id="scroll-up"
+    >
+      <i class="ri-arrow-up-line" aria-hidden="true"></i>
     </a>
 
     <!--=============== SCROLLREVEAL ===============-->
@@ -699,11 +812,25 @@
         "alternateName": "Yeshwanth Krishna",
         "url": "https://yeshwanth.net/",
         "jobTitle": "Software Development Engineer",
+        "knowsAbout": [
+          "React",
+          "Next.js",
+          "Node.js",
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "MySQL",
+          "MongoDB",
+          "AWS",
+          "Docker",
+          "Web Performance Optimization",
+          "System Architecture"
+        ],
         "image": [
           {
             "@type": "ImageObject",
             "url": "https://yeshwanth.net/assets/img/home-perfil.webp",
-            "caption": "V Yeshwanth Krishna — Software Development Engineer",
+            "caption": "V Yeshwanth Krishna, Software Development Engineer",
             "representativeOfPage": true
           },
           {
