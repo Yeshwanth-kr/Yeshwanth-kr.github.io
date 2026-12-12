@@ -1,51 +1,16 @@
 {
-  "$schema": "https://ard.example.org/schema/v1.json",
-  "version": "1.0.0",
-  "name": "V Yeshwanth Krishna — Portfolio",
-  "description": "Portfolio and software engineering hub of V Yeshwanth Krishna, showcasing full-stack web applications and developer tools.",
-  "url": "https://yeshwanth.net/",
-  "author": {
-    "name": "V Yeshwanth Krishna",
-    "url": "https://yeshwanth.net/"
-  },
-  "resources": [
+  "entries": [
     {
-      "name": "Portfolio Home",
-      "type": "webpage",
-      "url": "https://yeshwanth.net/",
-      "description": "Main portfolio showcasing projects, engineering experience, technical skills, and contact options."
-    },
-    {
-      "name": "LLMs Documentation",
-      "type": "documentation",
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:yeshwanth.net:documentation:llms",
+      "displayName": "V Yeshwanth Krishna Portfolio & Projects Documentation",
+      "type": "text/markdown",
       "url": "https://yeshwanth.net/llms.txt",
-      "mediaType": "text/markdown"
-    },
-    {
-      "name": "XML Sitemap",
-      "type": "sitemap",
-      "url": "https://yeshwanth.net/sitemap.xml",
-      "mediaType": "application/xml"
-    },
-    {
-      "name": "Budget Tracker",
-      "type": "webapp",
-      "url": "https://budget.yeshwanth.net/"
-    },
-    {
-      "name": "Pathfinding Visualizer",
-      "type": "webapp",
-      "url": "https://visualize.yeshwanth.net/"
-    },
-    {
-      "name": "ScratchPad",
-      "type": "webapp",
-      "url": "https://scratchpad.yeshwanth.net/"
-    },
-    {
-      "name": "Veloce Kanban",
-      "type": "webapp",
-      "url": "https://veloce.yeshwanth.net/"
+      "representativeQueries": [
+        "Who is V Yeshwanth Krishna?",
+        "What projects and web tools has Yeshwanth built on yeshwanth.net?",
+        "How can I contact V Yeshwanth Krishna or Hypertech Solutions?"
+      ]
     }
   ]
 }
